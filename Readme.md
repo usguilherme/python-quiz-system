@@ -2,6 +2,10 @@
 
 Projeto de um sistema de perguntas e respostas desenvolvido em Python, executado no terminal.
 
+## 📚 Contexto
+
+Este projeto faz parte dos estudos do curso de Python do Luiz Otávio Miranda na Udemy, desenvolvido até a seção 4 (estruturas de dados como listas e dicionários).
+
 ## 🚀 Funcionalidades
 
 - Sistema de quiz interativo
@@ -23,4 +27,4 @@ Projeto de um sistema de perguntas e respostas desenvolvido em Python, executado
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/python-quiz-system.git
+git clone https://github.com/usguilherme/python-quiz-system.git
